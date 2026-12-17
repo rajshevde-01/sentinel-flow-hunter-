@@ -1,0 +1,11 @@
+intel_providers:
+  otx_api_key: "YOUR_OTX_KEY_HERE"
+  min_reliability_score: 5
+
+thresholds:
+  entropy_limit: 3.8
+  ua_frequency_percentile: 0.05
+
+logging:
+  level: "INFO"
+  output_format: "json"
